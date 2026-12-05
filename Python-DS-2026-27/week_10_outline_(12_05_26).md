@@ -39,4 +39,3 @@ In Interactive NumPy, open each challenge from the **Challenges** section. Write
 - [ ] Label your work **Challenge 1: Temperature** and **Challenge 2: Grades**.
 - [ ] Submit screenshots of your completed work or the code you wrote for both challenges in **Google Classroom**.
 
-[Previous week: Week 9 outline](week_9_outline_%2811_14_26%29.md)
