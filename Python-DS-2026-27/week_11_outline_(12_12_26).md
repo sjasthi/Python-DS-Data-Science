@@ -1,10 +1,10 @@
-# Week 10: Introduction to Pandas Series and DataFrame
+# Week 11: Introduction to Pandas Series and DataFrame
 
 **Class date:** Saturday, December 12, 2026
 
 ## 📅 Overview
 
-In Week 9, we analyzed tabular data in spreadsheets. This week, we’ll use pandas to work with labeled data in Python. A Series is a one-dimensional collection with an index. A DataFrame is a two-dimensional table with row and column labels.
+In Week 10, we analyzed tabular data in spreadsheets. This week, we’ll use pandas to work with labeled data in Python. A Series is a one-dimensional collection with an index. A DataFrame is a two-dimensional table with row and column labels.
 
 ## 🎯 Learning Objectives
 
